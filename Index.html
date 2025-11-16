@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Desenvolvedora de sistemas web e interfaces modernas, funcionais e responsivas. Trabalho com HTML, CSS, JavaScript e design UI, criando experiências agradáveis e intuitivas para os usuários.">
+    <title>Karine Batista | Desenvolvedora Front-End</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="menu.css">
+    <link rel="stylesheet" href="chat.css">
+
+    <!-- Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="alternate" href="atom.xml" type="application/atom+xml" title="Atom">
+</head>
+<body>
+
+    <!-- Menu -->
+    <div class="menu-container">
+        <div class="menu-btn" onclick="toggleMenu()">☰</div>
+        <nav class="menu">
+            <a href="#Perfil">Perfil</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#contatos">Contato</a>
+            <a href="#sobre">Sobre mim</a>
+        </nav>
+    </div>
+
+    <script src="menu.js"></script>
+
+    <!-- PERFIL -->
+    <section class="perfil" id="Perfil">
+        <img src="foto-perfil.jpg" alt="Foto de Perfil">
+        <h2>Karine Batista</h2>
+        <p class="cargo">Desenvolvedora Front-End</p>
+        <p class="Sobre" style="color: #fff;">
+            Adoro criar interfaces modernas, funcionais e responsivas que ofereçam uma experiência agradável para o usuário. Trabalho com HTML, CSS, JavaScript e design de interfaces (UI), sempre buscando unir estética e usabilidade em cada projeto.
+        </p>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="cards-container" id="servicos">
+        <h2 class="titulo-cards">O que eu faço</h2>
+        <div class="cards">
+            <div class="serviço">
+                <i class="fa-solid fa-laptop-code"></i>
+                <h3>Sistemas Web</h3>
+                <p>Desenvolvimento completo de interfaces modernas e responsivas.</p>
+            </div>
+
+            <div class="serviço">
+                <i class="fa-solid fa-palette"></i>
+                <h3>Design UI</h3>
+                <p>Criação de layouts elegantes, minimalistas e profissionais.</p>
+            </div>
+
+            <div class="serviço">
+                <i class="fa-solid fa-mobile-screen"></i>
+                <h3>Responsividade</h3>
+                <p>Sites que funcionam perfeitamente no celular, tablet e PC.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE MIM -->
+    <section class="sobre-footer" id="sobre">
+        <div class="sobre-mim">
+            <h2 style="text-align: center;">Sobre mim</h2>
+            <p>
+               Estou cursando Ciência da Computação e atualmente no 4º semestre. Desenvolvi paixão por front-end, criação de sistemas web e design. Gosto de transformar ideias em interfaces bonitas, funcionais e intuitivas.
+               Busco um estágio em Front-End para aplicar meus conhecimentos, aprender novas tecnologias e crescer junto com a equipe. Quero contribuir de forma criativa e sempre entregar algo melhor do que quando comecei.
+               Tenho experiência com HTML, CSS, JavaScript, responsividade, boas práticas de UI/UX e criação de interfaces modernas. Adoro desafios e estou sempre melhorando meus projetos e evoluindo como desenvolvedora.
+            </p>
+        </div>
+
+        <!-- RODAPÉ -->
+        <footer class="rodape">
+            <p><i class="fa-solid fa-location-dot"></i> Imperatriz - Maranhão</p>
+            <div class="redes" id="contatos">
+                <a href="https://www.instagram.com/karinebatistadev/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://wa.me/5599991856737"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="https://github.com/karinebatistadev"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/karine-batista-778a2a30a/"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+            <p>© 2025 - Karine Batista</p>
+        </footer>
+    </section>
+
+    <!-- CHAT -->
+    <div class="chat-bot-btn" onclick="toggleChat()">💬</div>
+    <div class="chat-box" id="chatBox">
+        <div class="chat-header">
+            <span>Chat Robô</span>
+            <button onclick="toggleChat()">X</button>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            <p class="bot">Olá! Me chamo Enrika. Como posso ajudá-la hoje?</p>
+        </div>
+        <div class="chat-input">
+            <input type="text" id="chatText" placeholder="Digite sua mensagem..." onkeypress="enviarComEnter(event)">
+            <button onclick="sendMessage()">Enviar</button>
+        </div>
+    </div>
+
+    <script src="chat.js"></script>
+
+</body>
+</html>

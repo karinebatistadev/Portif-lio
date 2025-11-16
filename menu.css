@@ -1,0 +1,326 @@
+/* ============================
+   RESET & BASE
+============================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #000000;
+    color: #1e1e1e;
+    line-height: 1.6;
+}
+
+/* ============================
+    MENU DESKTOP
+============================= */
+.menu-container {
+    width: 100%;
+    background: #000;
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+    padding: 18px 0;
+}
+
+.menu a {
+    color: #fff;
+    font-size: 17px;
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+.menu a:hover {
+    color: #ba75ff;
+}
+
+.menu a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 3px;
+    background: #ba75ff;
+    bottom: -5px;
+    left: 0;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.menu a:hover::after {
+    width: 100%;
+}
+
+/* ============================
+    BOTÃO HAMBÚRGUER MOBILE
+============================= */
+.menu-btn {
+    display: none;
+    font-size: 28px;
+    padding: 15px;
+    cursor: pointer;
+    color: #fff;
+}
+
+/* ============================
+    MOBILE RESPONSIVO
+============================= */
+@media (max-width: 700px) {
+    .menu-btn {
+        display: block;
+        padding-left: 20px;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0;
+        gap: 0;
+        overflow: hidden;
+        height: 0;
+        transition: 0.3s ease;
+    }
+
+    .menu a {
+        width: 100%;
+        padding: 15px 20px;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+        font-size: 16px;
+    }
+
+    /* MENU ABERTO */
+    .menu-ativo {
+        height: auto;
+        padding-bottom: 10px;
+    }
+}
+
+.perfil {
+    max-width: 780px;
+    background: #000000;
+    margin: 50px auto;
+    padding: 40px;
+    border-radius: 25px 8rem;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    box-shadow: 0px 8px 30px rgba(0,0,0,0.12);
+    flex-wrap: wrap;
+}
+
+.perfil img {
+    width: 180px;
+    height: 180px;
+    border-radius: 30px 8rem;
+    object-fit: cover;
+    border: 5px solid  #ba75ff;
+}
+
+.perfil h2 {
+    font-size: 30px;
+    color: #6c4e7c;
+    margin-bottom: 5px;
+}
+
+.perfil .cargo {
+    font-size: 18px;
+    color: #fdf5f5;
+    font-weight: 500;
+}
+
+/* -------- PERFIL MOBILE -------- */
+@media (max-width: 768px) {
+    .perfil {
+        text-align: center;
+        justify-content: center;
+        padding: 25px;
+    }
+
+    .perfil img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .perfil h2 {
+        font-size: 25px;
+    }
+
+    .perfil .cargo {
+        font-size: 16px;
+    }
+}
+
+
+/* ============================
+   CARDS PROFISSIONAIS
+============================= */
+.cards-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.titulo-cards {
+    font-size: 28px;
+    font-weight: 700;
+    color:  #6c4e7c;
+    margin-bottom: 25px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.serviço {
+    background: #ffffff;
+    padding: 30px 20px;
+    border-radius: 18px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.10);
+    transition: 0.3s ease;
+}
+
+.serviço i {
+    font-size: 45px;
+    color: #6a1bb9;
+    margin-bottom: 15px;
+}
+
+.serviço h3 {
+    color: #2b0440;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.serviço p {
+    color: #0c0a0a;
+    font-size: 15px;
+}
+
+.serviço:hover {
+    transform: translateY(-6px);
+    box-shadow: 0px 12px 28px rgba(0,0,0,0.12);
+}
+
+
+/* -------- CARDS MOBILE -------- */
+@media (max-width: 430px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 25px 15px;
+    }
+
+    .card i {
+        font-size: 38px;
+    }
+
+    .card h3 {
+        font-size: 18px;
+    }
+
+    .card p {
+        font-size: 14px;
+    }
+}
+
+
+/* ============================
+   BLOCO SOBRE MIM PROFISSIONAL
+============================= */
+.sobre-mim {
+    max-width: 800px;
+    background: #ffffff;
+    padding: 35px;
+    margin: 60px auto;
+    border-radius: 20px;
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.10);
+}
+
+.sobre-mim h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+    color: #2b0440;
+}
+
+.sobre-mim p {
+    color: #444;
+    font-size: 16px;
+}
+
+/* -------- SOBRE MOBILE -------- */
+@media (max-width: 480px) {
+    .sobre-mim {
+        padding: 25px;
+        margin: 40px 15px;
+    }
+
+    .sobre-mim h2 {
+        font-size: 22px;
+    }
+
+    .sobre-mim p {
+        font-size: 14px;
+    }
+}
+
+
+/* ============================
+   RODAPÉ MODERNO
+============================= */
+.rodape {
+    background: #1e1e1e;
+    color: #dcdcdc;
+    padding: 35px 10px;
+    text-align: center;
+    margin-top: 60px;
+}
+
+.rodape i {
+    color: #b98cff;
+    margin-right: 8px;
+}
+
+.redes {
+    margin: 15px 0;
+}
+
+.redes a {
+    color: #fff;
+    margin: 0 10px;
+    font-size: 28px;
+    transition: 0.3s;
+}
+
+.redes a:hover {
+    color: #b98cff;
+    transform: scale(1.15);
+}
+
+/* -------- RODAPÉ MOBILE -------- */
+@media (max-width: 480px) {
+    .redes a {
+        font-size: 24px;
+        margin: 0 6px;
+    }
+
+    .rodape {
+        padding: 25px 5px;
+    }
+}
